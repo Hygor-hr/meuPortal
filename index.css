@@ -1,0 +1,128 @@
+/* 1. Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Base da página */
+body {
+    font-family:'Arial Narrow', Arial, sans-serif;
+    color: #000000;
+    min-height:100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #eee9e9;
+}
+
+.logo {
+    width:300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Imagens de fundo: ESQ e DIR */
+.fundo {
+    position: fixed;
+    width: 50%;
+    height: 100vh;
+    z-index: -1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.fundo-esquerda {
+    left: 0;
+    background-image: url("./imgs/criancas.png");
+
+}
+
+.fundo-direita {
+    right: 0;
+    background-image: url("./imgs/menina.png");
+}
+
+/* Painel central com transparência */
+.login {
+    width: 600px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.88);
+}
+
+.login h1 {
+    font-size: 18px;
+    font-weight: normal;
+
+
+}
+
+/* .logo {} */
+
+.login h2 {
+    font-size: 16.5px;
+    font-weight: normal;
+    /* Alteração na largura */
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+input[type="text"],
+input[type="password"]{
+    display: block;
+
+    width: 300px;
+    margin-right: auto;
+    margin-left: auto;
+
+    padding: 10px 12px;
+    margin-bottom: 40px;
+    font-size: 16px;
+    color: #333;
+    background-color: rgba(255, 255, 255);
+    border: 1px solid #c8c8c8;
+}
+
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #4aa3e8;
+}
+
+button {
+    padding: 12px 22px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+
+    background-color: #d73220;
+    color: #fff;
+    border: none;
+    cursor : pointer;
+
+    text-transform: uppercase;
+}
+
+button:hover{
+    background-color: gray;
+}
+
+/* texto inferior */
+
+.links{
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.links a{
+    color: #d73220;
+}
